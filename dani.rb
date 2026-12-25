@@ -1,8 +1,8 @@
 class Dani < Formula
   desc "Keyboard-first calendar for Google Calendar and macOS calendars"
   homepage "https://github.com/aleksandargosevski/dani"
-  url "https://github.com/aleksandargosevski/dani/releases/download/v0.1.0/Dani-0.1.0.zip"
-  sha256 "9dd6c3101103fc6df3c2b91eadb9af96f22f385e3193d91e3f4e5fa518746436"
+  url "https://github.com/aleksandargosevski/dani/releases/download/v0.2.0/Dani-0.2.0.zip"
+  sha256 "ff69aabdfd1ffe3f440ded6ca9f3408b2bed614de1299828e8491be246dc9b0d"
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
