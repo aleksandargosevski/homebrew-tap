@@ -1,8 +1,8 @@
 class Skica < Formula
   desc "Fast, keyboard-first design app for macOS"
   homepage "https://github.com/aleksandargosevski/skica"
-  url "https://github.com/aleksandargosevski/skica/releases/download/v0.3.0/Skica-0.3.0.zip"
-  sha256 "a2782dd50a693145af41dfb05d32ad1e077d54db51d09d21172ca0d6282bdd6e"
+  url "https://github.com/aleksandargosevski/skica/releases/download/v0.3.1/Skica-0.3.1.zip"
+  sha256 "47fed002813a115d2abf1ac24ae23ff6d6c686d08ca7c05030383741a088448f"
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
