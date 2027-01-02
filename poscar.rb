@@ -1,8 +1,8 @@
 class Poscar < Formula
   desc "Fast, keyboard-first mail app for Gmail and IMAP"
   homepage "https://github.com/aleksandargosevski/poscar"
-  url "https://github.com/aleksandargosevski/poscar/releases/download/v0.3.0/Poscar-0.3.0.zip"
-  sha256 "a9b5caa3b1ba6dfbddccab7de6dd66cb04ed95d0938f6d01ed15a25a6b836913"
+  url "https://github.com/aleksandargosevski/poscar/releases/download/v0.3.1/Poscar-0.3.1.zip"
+  sha256 "3a063ba77f9d222c4978133bca8af9251644fd7d061b172b15e0d9f2961a304b"
 
   depends_on arch: :arm64
   depends_on macos: :sequoia
